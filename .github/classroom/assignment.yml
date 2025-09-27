@@ -1,0 +1,33 @@
+name: Assignment - Branch Statements in Python
+
+description: |
+  Це завдання з теми "Branch Statements" (умовні оператори) у Python.
+  Студентам потрібно реалізувати функцію evaluate_grade(), яка демонструє
+  використання if/elif/else конструкцій з складними умовами.
+  
+  Завдання включає:
+  - Роботу з умовними операторами
+  - Boolean логіку
+  - Складні умови з множинними перевірками
+  - Повернення структурованих даних (tuple)
+
+public: false
+template: false
+clone_url: ""
+
+# Налаштування для автоматичного оцінювання
+feedback:
+  # Автоматичний feedback після кожного commit
+  auto: true
+  
+  # Показати результати студенту одразу
+  visible: true
+
+# Дозволити студентам бачити тести
+show_test_results: true
+
+# Максимальний бал за завдання
+points_possible: 100
+
+# Deadline (можна налаштувати при створенні assignment)
+# due_date: "2025-12-31T23:59:59Z"

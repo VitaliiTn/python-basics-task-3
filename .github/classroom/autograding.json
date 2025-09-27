@@ -1,0 +1,104 @@
+{
+    "tests": [
+        {
+            "name": "Test 1: High score with extra credit (B->A)",
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_high_score_with_extra_credit -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "Test 2: Low attendance failure",
+            "setup": "",
+            "run": "python -m pytest test_main.py::test_low_attendance_failure -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "Test 3: D grade upgrade with high attendance",
+            "setup": "",
+            "run": "python -m pytest test_main.py::test_d_grade_upgrade_with_high_attendance -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "Test 4: Regular A grade",
+            "setup": "",
+            "run": "python -m pytest test_main.py::test_regular_a_grade -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "Test 5: Failure due to low score",
+            "setup": "",
+            "run": "python -m pytest test_main.py::test_failure_low_score -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "Test 6: Regular B grade without extra credit",
+            "setup": "",
+            "run": "python -m pytest test_main.py::test_regular_b_grade -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "Test 7: Regular C grade",
+            "setup": "",
+            "run": "python -m pytest test_main.py::test_regular_c_grade -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "Test 8: Regular D grade without upgrade",
+            "setup": "",
+            "run": "python -m pytest test_main.py::test_regular_d_grade -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "Test 9: Boundary cases for grades",
+            "setup": "",
+            "run": "python -m pytest test_main.py::test_boundary_cases -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "Test 10: Attendance boundary cases",
+            "setup": "",
+            "run": "python -m pytest test_main.py::test_attendance_boundary -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        }
+    ]
+}
