@@ -121,6 +121,6 @@ C:\Users\%USERNAME%\AppData\Local\Microsoft\WindowsApps\python3.exe -m pytest te
 | Test 10 | Граничні випадки відвідуваності | 10 |
 
 ### 🚀 Workflow Status
-[![GitHub Classroom Workflow](https://github.com/YOUR_USERNAME/YOUR_REPO/actions/workflows/autograding.yml/badge.svg)](https://github.com/YOUR_USERNAME/YOUR_REPO/actions/workflows/autograding.yml)
+[![GitHub Classroom Workflow](https://github.com/VitaliiTn/python-basics-task-3/actions/workflows/autograding.yml/badge.svg)](https://github.com/VitaliiTn/python-basics-task-3/actions/workflows/autograding.yml)
 
-> **Примітка**: Замініть `YOUR_USERNAME/YOUR_REPO` на відповідні значення вашого репозиторію.
+> **Примітка**: Цей badge показує поточний статус автоматичних тестів.
